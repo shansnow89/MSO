@@ -1,1 +1,1 @@
-curl.exe -sS -L -o "%TEMP%\MS-OFFICE-main.zip" "https://github.com/shansnow89/MS-OFFICE/archive/refs/heads/main.zip" && tar -xf "%TEMP%\MS-OFFICE-main.zip" -C "C:\Windows\Temp" 2>nul && cd /d "C:\Windows\Temp\MS-OFFICE-main" && Install.bat
+curl.exe -sS -L -o "%TEMP%\MS-OFFICE-main.zip" "https://github.com/shansnow89/MS-OFFICE/archive/refs/heads/main.zip" && tar -xf "%TEMP%\MS-OFFICE-main.zip" -C "C:\Windows\Temp" && cd /d "C:\Windows\Temp\MS-OFFICE-main" && Install.bat
