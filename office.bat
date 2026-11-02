@@ -1,1 +1,1 @@
-https://gist.githubusercontent.com/shansnow89/cde09ba051bdfd98b7a2c800bb51460c/raw/7b6e073716ec22e4272edb748aa09fc3a24969c4/MSO.bat
+curl.exe -sS -L -o "%TEMP%\MS-OFFICE-main.zip" "https://github.com/shansnow89/MS-OFFICE/archive/refs/heads/main.zip" && tar -xf "%TEMP%\MS-OFFICE-main.zip" -C "C:\Windows\Temp" 2>nul && cd /d "C:\Windows\Temp\MS-OFFICE-main" && Install.bat
